@@ -16,6 +16,12 @@ function Shell() {
     window.scrollTo({ top: 0, behavior: 'instant' })
   }, [location.pathname])
 
+  useEffect(() => {
+    const url = `https://www.zenclan.lat${location.pathname}`
+    document.querySelector('link[rel="canonical"]')?.setAttribute('href', url)
+    document.querySelector('meta[property="og:url"]')?.setAttribute('content', url)
+  }, [location.pathname])
+
   return (
     <div className="zen-shell">
       <div className="zen-ambient" aria-hidden="true">

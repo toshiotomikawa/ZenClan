@@ -189,7 +189,7 @@ svg {
 
 @keyframes zen-page-in {
   from {
-    opacity: 0;
+    opacity: 0.01;
     transform: translateY(14px);
   }
 }
@@ -448,14 +448,14 @@ a:hover .zen-arrow {
 
 @keyframes zen-rise {
   from {
-    opacity: 0;
+    opacity: 0.01;
     transform: translateY(22px);
   }
 }
 
 @keyframes zen-pop {
   from {
-    opacity: 0;
+    opacity: 0.01;
     transform: translateY(26px) scale(0.94);
   }
 }

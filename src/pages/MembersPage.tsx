@@ -93,6 +93,7 @@ function MembersPage() {
               <div key={m.name} className="zen-clan-row" data-reveal style={delay((i % 3) * 0.06)}>
                 <span
                   className={m.isBot ? 'zen-avatar zen-avatar--muted zen-avatar--bot' : 'zen-avatar zen-avatar--muted'}
+                  role={m.isBot ? 'img' : undefined}
                   aria-label={m.isBot ? 'Bot da comunidade' : undefined}
                   title={m.isBot ? 'Bot da comunidade' : undefined}
                 >
